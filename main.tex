@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+
+%===========PACKAGES===========
+\usepackage[a4paper, margin=1in]{geometry} % 设置页面边距
+\usepackage{amsmath, amssymb}             % AMS 数学宏包
+\usepackage{graphicx}                     % 用于插入图片
+\usepackage{fancyhdr}                     % 用于设置页眉页脚 (可选)
+%\usepackage{hyperref}                     % 创建超链接 (可选)
+\usepackage[colorlinks=true, linkcolor=blue, citecolor=green]{hyperref}
+\usepackage{amsfonts}
+\usepackage{comment}
+\usepackage{booktabs} % 三线表
+\usepackage{multirow} % 合并行
+\usepackage{tabularx}
+\usepackage{ctex}
+
+
+%===========DOCUMENT INFORMATION===========
+% --- 在这里修改你的信息 ---
+\newcommand{\DDL}{Due: 10.20}
+\newcommand{\homeworkTitle}{Numerical Analysis Homework 2}
+\newcommand{\Tdate}{10.14}
+
+%===========HEADER AND FOOTER=========== (可选)
+\pagestyle{fancy}
+\fancyhf{} % 清空所有页眉页脚
+\lhead{\homeworkTitle}
+\rhead{\DDL}
+\cfoot{\thepage}
+
+%===========CUSTOM COMMANDS===========
+\newcommand{\exercise}[1]{\subsection*{\underline{Problem #1}}}
+\newcommand{\solution}{\paragraph{Proof:}}
+
+%===========TITLE FORMATTING===========
+\title{
+    \vspace{-2cm} % 向上调整标题位置
+    \textbf{\homeworkTitle} \\
+    \large \name \ Jonh \\
+    \normalsize \Tdate
+}
+\author{}
+%===========DOCUMENT BEGINS===========
+\begin{document}
+\date{}
+
+\maketitle
+\thispagestyle{fancy} % 使首页也应用 fancy 样式
+\vspace*{-2cm} % 在这里添加负向距离，-2cm可以根据你的需要调整
+\exercise{1}
+ do it
+
+
+\solution
+I have solved it 
+
+
+\end{document}
